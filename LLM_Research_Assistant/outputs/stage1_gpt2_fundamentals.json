@@ -1,0 +1,48 @@
+{
+  "model": "gpt2",
+  "example_text": "neuroimmunomodulation",
+  "tokens": [
+    "ne",
+    "uro",
+    "im",
+    "mun",
+    "om",
+    "od",
+    "ulation"
+  ],
+  "token_ids": [
+    710,
+    1434,
+    320,
+    6199,
+    296,
+    375,
+    1741
+  ],
+  "number_of_tokens": 7,
+  "embedding_matrix_shape": [
+    50257,
+    768
+  ],
+  "token_embeddings_shape": [
+    1,
+    7,
+    768
+  ],
+  "position_embedding_matrix_shape": [
+    1024,
+    768
+  ],
+  "position_embeddings_shape": [
+    1,
+    7,
+    768
+  ],
+  "combined_input_embeddings_shape": [
+    1,
+    7,
+    768
+  ],
+  "generation_prompt": "Medical imaging researchers use deep learning to",
+  "generated_text": "Medical imaging researchers use deep learning to measure the brain's ability to recognize faces and to learn how the human brain works.\n\nThe team used a method developed by researchers from the University of Illinois, Chicago, and the University of Colorado"
+}
